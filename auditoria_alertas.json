@@ -1,0 +1,130 @@
+[
+  {
+    "id_alerta": "ALT-010",
+    "mensaje": "Me acaban de vaciar la nequi/cuenta y yo no he hecho nada",
+    "score_transaccion": 0.25,
+    "prioridad_final": "CRÍTICO",
+    "consulta_rag": "Me acaban de vaciar la nequi/cuenta y yo no he hecho nada",
+    "politica_principal": "POL-01: Emergencia y fraude confirmado (CRÍTICO)",
+    "similitud_principal": 0.6724,
+    "politicas_recuperadas": [
+      {
+        "id_chunk": "01",
+        "titulo": "POL-01: Emergencia y fraude confirmado (CRÍTICO)",
+        "similitud": 0.6724
+      },
+      {
+        "id_chunk": "02",
+        "titulo": "POL-02: Pérdida o extravío de tarjeta física con movimientos sospechosos",
+        "similitud": 0.6635
+      }
+    ],
+    "checklist_operativo": [
+      "Escalamiento prioritario: revisar bloqueo inmediato de tarjeta/sesión."
+    ],
+    "analisis_llm": "1. **Resumen del caso:**\nEl cliente reporta que le acaban de vaciar la cuenta (Nequi) sin su consentimiento. La prioridad final es CRÍTICO y el score de la transacción es 0.25.\n\n2. **Política aplicable:**\nAplica la política `[fp01] POL-01: Emergencia y fraude confirmado (CRÍTICO)`. Esta indica que si el cliente reporta vaciamiento de cuenta o acceso no autorizado, la prioridad es CRÍTICO, y se debe aplicar bloqueo preventivo inmediato del canal afectado, notificar al cliente y escalar a respuesta urgente sin demora.\n\n3. **Verificaciones sugeridas:**\nSegún la política proporcionada, el analista debe aplicar el bloqueo preventivo inmediato del canal afectado, notificar al cliente y escalar a respuesta urgente sin demora. *(Nota: La información sobre comercios, montos, verificación de tarjeta física o reposición/disputa no está en las políticas y corresponde a otra política).*"
+  },
+  {
+    "id_alerta": "ALT-019",
+    "mensaje": "Me hicieron un retiro que yo no autorice, ayudenme urgente",
+    "score_transaccion": 0.19,
+    "prioridad_final": "CRÍTICO",
+    "consulta_rag": "Me hicieron un retiro que yo no autorice, ayudenme urgente",
+    "politica_principal": "POL-03: Posible transacción realizada por familiar o tercero conocido",
+    "similitud_principal": 0.664,
+    "politicas_recuperadas": [
+      {
+        "id_chunk": "03",
+        "titulo": "POL-03: Posible transacción realizada por familiar o tercero conocido",
+        "similitud": 0.664
+      },
+      {
+        "id_chunk": "01",
+        "titulo": "POL-01: Emergencia y fraude confirmado (CRÍTICO)",
+        "similitud": 0.6592
+      }
+    ],
+    "checklist_operativo": [
+      "Escalamiento prioritario: revisar bloqueo inmediato de tarjeta/sesión.",
+      "Confirmar posible uso compartido de dispositivo, clave o sesión."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** El cliente reporta que le hicieron un retiro no autorizado y pide ayuda urgente. Su prioridad final es CRÍTICO y el score de la transacción es 0.19.\n\n2. **Política aplicable:** Aplica la política **[fp01] POL-01: Emergencia y fraude confirmado (CRÍTICO)**. El texto indica que si el cliente reporta acceso no autorizado, vaciamiento de cuenta o una transacción con puntaje crítico, la prioridad es CRÍTICO, y se debe aplicar bloqueo preventivo inmediato de la tarjeta o canal afectado, notificar al cliente y escalar a respuesta urgente sin demora. (Nota: La política [fp03] no aplica, ya que el cliente no duda sobre un familiar o tercero conocido, sino que reporta un retiro no autorizado).\n\n3. **Verificaciones sugeridas:** Según la política aplicada, se debe realizar el bloqueo preventivo inmediato de la tarjeta o canal afectado, notificar al cliente y escalar a respuesta urgente sin demora. La información sobre uso compartido de dispositivo, clave o sesión descrita en [fp03] no aplica para este caso."
+  },
+  {
+    "id_alerta": "ALT-048",
+    "mensaje": "Veo una transferencia saliente pero no se si la hice yo o mi hermano",
+    "score_transaccion": 0.54,
+    "prioridad_final": "REVISAR",
+    "consulta_rag": "Veo una transferencia saliente pero no se si la hice yo o mi hermano",
+    "politica_principal": "POL-03: Posible transacción realizada por familiar o tercero conocido",
+    "similitud_principal": 0.735,
+    "politicas_recuperadas": [
+      {
+        "id_chunk": "03",
+        "titulo": "POL-03: Posible transacción realizada por familiar o tercero conocido",
+        "similitud": 0.735
+      },
+      {
+        "id_chunk": "02",
+        "titulo": "POL-02: Pérdida o extravío de tarjeta física con movimientos sospechosos",
+        "similitud": 0.6229
+      }
+    ],
+    "checklist_operativo": [
+      "Revisión manual: validar movimientos recientes y contexto del cliente.",
+      "Confirmar posible uso compartido de dispositivo, clave o sesión."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** El cliente reporta que ve una transferencia saliente pero duda si la realizó él o su hermano. La prioridad final es REVISAR y el score de la transacción es 0.54.\n\n2. **Política aplicable:** Aplica la política **POL-03 (Posible transacción realizada por familiar o tercero conocido)**. Indica que si el cliente duda si una transferencia o compra la realizó un familiar cercano o persona con acceso previo, el caso cae en REVISAR, y se debe verificar el uso compartido de dispositivo, clave o sesión y confirmar con el titular si reconoce la operación antes de abrir un contracargo por fraude externo. (La información sobre pérdida de tarjeta de POL-02 no está relacionada con este caso).\n\n3. **Verificaciones sugeridas:** Según la política POL-03, el analista debe:\n   - Verificar si hubo uso compartido de dispositivo, clave o sesión.\n   - Confirmar con el titular si reconoce la operación."
+  },
+  {
+    "id_alerta": "ALT-055",
+    "mensaje": "Me aparece un movimiento en una hora en que estaba durmiendo",
+    "score_transaccion": 0.69,
+    "prioridad_final": "REVISAR",
+    "consulta_rag": "Me aparece un movimiento en una hora en que estaba durmiendo",
+    "politica_principal": "POL-03: Posible transacción realizada por familiar o tercero conocido",
+    "similitud_principal": 0.6515,
+    "politicas_recuperadas": [
+      {
+        "id_chunk": "03",
+        "titulo": "POL-03: Posible transacción realizada por familiar o tercero conocido",
+        "similitud": 0.6515
+      },
+      {
+        "id_chunk": "02",
+        "titulo": "POL-02: Pérdida o extravío de tarjeta física con movimientos sospechosos",
+        "similitud": 0.6329
+      }
+    ],
+    "checklist_operativo": [
+      "Revisión manual: validar movimientos recientes y contexto del cliente.",
+      "Confirmar posible uso compartido de dispositivo, clave o sesión."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** \nEl cliente reporta un movimiento en una hora en la que estaba durmiendo. La prioridad final es REVISAR y el score de la transacción es 0.69.\n\n2. **Política aplicable:** \nLas políticas recuperadas ([fp02] POL-02 y [fp03] POL-03) no mencionan situaciones de movimientos ocurridos mientras el cliente dormía. Con la información proporcionada en las políticas, no es posible determinar cuál política encaja específicamente en este caso.\n\n3. **Verificaciones sugeridas:** \nLa información disponible en las políticas no especifica las verificaciones que debe realizar el analista para un caso donde el cliente reporta una transacción mientras dormía."
+  },
+  {
+    "id_alerta": "ALT-089",
+    "mensaje": "Como puedo configurar alertas de saldo en mi celular?",
+    "score_transaccion": 0.14,
+    "prioridad_final": "BAJO",
+    "consulta_rag": "Como puedo configurar alertas de saldo en mi celular?",
+    "politica_principal": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "similitud_principal": 0.589,
+    "politicas_recuperadas": [
+      {
+        "id_chunk": "04",
+        "titulo": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+        "similitud": 0.589
+      },
+      {
+        "id_chunk": "01",
+        "titulo": "POL-01: Emergencia y fraude confirmado (CRÍTICO)",
+        "similitud": 0.5752
+      }
+    ],
+    "checklist_operativo": [
+      "Seguimiento estándar: registrar evidencia sin escalamiento urgente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** El cliente consulta cómo configurar alertas de saldo en su celular. La prioridad asignada es BAJO y el score de la transacción es 0.14.\n\n2. **Política aplicable:** Aplica la política [fp04] POL-04 (Consultas rutinarias o dudas operativas - BAJO), la cual indica que las preguntas sobre consultar saldos sin indicios de compromiso de seguridad corresponden a BAJO y se atienden por flujo normal de soporte sin escalamiento a mesa de fraude.\n\n3. **Verificaciones sugeridas:** Según la política proporcionada, no se indican verificaciones específicas para este caso, ya que se registra sin escalamiento a mesa de fraude y se atiende por el flujo normal de soporte (la información proporcionada no especifica plazos ni pasos adicionales)."
+  }
+]

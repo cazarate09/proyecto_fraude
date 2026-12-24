@@ -1,0 +1,517 @@
+[
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-088",
+    "mensaje": "Quiero consultar el estado de mi solicitud de producto",
+    "score_transaccion": 0.23,
+    "prioridad_final": "BAJO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "similitud_principal": 0.6908,
+    "margen_top1_top2": 0.0278,
+    "checklist_operativo": [
+      "Seguimiento estándar: registrar evidencia sin escalamiento urgente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** El cliente consulta el estado de su solicitud de producto. La prioridad final es BAJO y el score de la transacción es 0.23.\n\n2. **Política aplicable:** Aplica la política `[fp04] POL-04: Consultas rutinarias o dudas operativas (BAJO)`, la cual indica que las consultas rutinarias o dudas operativas sin indicios de compromiso de seguridad corresponden a prioridad baja, se registran sin escalamiento a la mesa de fraude y deben atenderse por el flujo normal de soporte.\n\n3. **Verificaciones sugeridas:** Según la política, se debe atender al cliente por el flujo normal de soporte sin realizar escalamiento a la mesa de fraude. (La información sobre otras verificaciones no se encuentra en las políticas proporcionadas).",
+    "error_llm": null,
+    "politica_rag_original": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-076",
+    "mensaje": "Como cambio la clave de mi cajero automatico?",
+    "score_transaccion": 0.21,
+    "prioridad_final": "BAJO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "similitud_principal": 0.7126,
+    "margen_top1_top2": 0.1213,
+    "checklist_operativo": [
+      "Seguimiento estándar: registrar evidencia sin escalamiento urgente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:**\nEl cliente pregunta cómo cambiar la clave de su cajero automático. La prioridad final es BAJO y el score de la transacción es 0.21, sin indicios de compromiso de seguridad.\n\n2. **Política aplicable:**\nAplica la política `[fp04] POL-04: Consultas rutinarias o dudas operativas (BAJO)`. Esta indica que las preguntas sobre cómo cambiar clave de cajero, ubicar oficinas/cajeros o consultar saldos sin indicios de compromiso de seguridad corresponden a prioridad BAJO, se registran sin escalamiento a mesa de fraude y se atienden por flujo normal de soporte.\n\n3. **Verificaciones sugeridas:**\nSegún la política, se debe atender la solicitud por el flujo normal de soporte sin realizar escalamiento a la mesa de fraude. La información proporcionada no incluye verificaciones adicionales.",
+    "error_llm": null,
+    "politica_rag_original": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-084",
+    "mensaje": "Como puedo ver el numero de mi cuenta completo en la app?",
+    "score_transaccion": 0.11,
+    "prioridad_final": "BAJO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "similitud_principal": 0.6197,
+    "margen_top1_top2": 0.0156,
+    "checklist_operativo": [
+      "Seguimiento estándar: registrar evidencia sin escalamiento urgente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** El cliente pregunta cómo ver el número de su cuenta completo en la app. La prioridad final es BAJO y el score de la transacción es 0.11.\n\n2. **Política aplicable:** Aplica la política **[fp04] POL-04: Consultas rutinarias o dudas operativas (BAJO)**. El texto indica que las preguntas sobre consultas de saldos o dudas operativas sin indicios de compromiso de seguridad corresponden a BAJO, se registran sin escalamiento a mesa de fraude y se atienden por flujo normal de soporte.\n\n3. **Verificaciones sugeridas:** Según la política, la acción sugerida es atender el caso por el flujo normal de soporte sin escalamiento a mesa de fraude. La información proporcionada en las políticas no menciona verificaciones adicionales para este caso.",
+    "error_llm": null,
+    "politica_rag_original": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-078",
+    "mensaje": "Quiero consultar el historial de pagos de los ultimos tres meses",
+    "score_transaccion": 0.13,
+    "prioridad_final": "BAJO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-05: Disputas de comercio, pagos digitales y ajustes",
+    "similitud_principal": 0.6769,
+    "margen_top1_top2": 0.0068,
+    "checklist_operativo": [
+      "Seguimiento estándar: registrar evidencia sin escalamiento urgente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:**\nEl cliente solicita consultar el historial de pagos de los últimos tres meses. La prioridad final de la alerta es BAJO y el score de la transacción es 0.13, sin indicios de compromiso de seguridad.\n\n2. **Política aplicable:**\nAplica la política **[fp04] POL-04: Consultas rutinarias o dudas operativas (BAJO)**. El texto indica que las preguntas sobre consultas de saldos o dudas operativas sin indicios de compromiso de seguridad corresponden a prioridad BAJO, se registran sin escalamiento a la mesa de fraude y se atienden por el flujo normal de soporte. *(Nota: La política [fp05] sobre disputas y ajustes no es aplicable a este caso según la información proporcionada).*\n\n3. **Verificaciones sugeridas:**\nSegún la política aplicable, no se debe escalar a la mesa de fraude; el analista debe registrar el caso y atender la solicitud del cliente a través del flujo normal de soporte.",
+    "error_llm": null,
+    "politica_rag_original": "POL-05: Disputas de comercio, pagos digitales y ajustes",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-069",
+    "mensaje": "solicito copia del extracto de enero porfavor",
+    "score_transaccion": 0.16,
+    "prioridad_final": "BAJO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "similitud_principal": 0.6784,
+    "margen_top1_top2": 0.0448,
+    "checklist_operativo": [
+      "Seguimiento estándar: registrar evidencia sin escalamiento urgente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:**\nEl cliente solicita una copia del extracto de enero. La prioridad final es BAJO y el score de la transacción es 0.16.\n\n2. **Política aplicable:**\nAplica la política `[fp04] POL-04: Consultas rutinarias o dudas operativas (BAJO)`. El texto indica que las consultas rutinarias o dudas operativas sin indicios de compromiso de seguridad corresponden a prioridad BAJA, se registran sin escalamiento a la mesa de fraude y se atienden por el flujo normal de soporte.\n\n3. **Verificaciones sugeridas:**\nLa política proporcionada no menciona verificaciones específicas para este caso, ya que solo indica que debe atenderse por el flujo normal de soporte sin escalamiento a la mesa de fraude.",
+    "error_llm": null,
+    "politica_rag_original": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-070",
+    "mensaje": "Gracias por la ayuda de ayer, todo quedo claro",
+    "score_transaccion": 0.07,
+    "prioridad_final": "BAJO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "similitud_principal": 0.6991,
+    "margen_top1_top2": 0.0654,
+    "checklist_operativo": [
+      "Seguimiento estándar: registrar evidencia sin escalamiento urgente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** \nEl cliente reporta agradecimiento por ayuda previa y aclara que todo quedó claro. La prioridad final es BAJO con un score de transacción de 0.07.\n\n2. **Política aplicable:** \nAplica la política `[fp04] POL-04: Consultas rutinarias o dudas operativas (BAJO)`. El texto indica que las preguntas sobre cómo cambiar clave de cajero, ubicar oficinas/cajeros o consultar saldos sin indicios de compromiso de seguridad corresponden a BAJO, se registran sin escalamiento a mesa de fraude y se atienden por flujo normal de soporte.\n\n3. **Verificaciones sugeridas:** \nSegún la política proporcionada, no se menciona ninguna verificación específica para este caso, ya que solo se debe atender por el flujo normal de soporte sin escalamiento a mesa de fraude. La información sobre \"uso compartido de dispositivo, clave o sesión\" pertenece a otra política (`POL-03`) que no aplica al caso actual.",
+    "error_llm": null,
+    "politica_rag_original": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-089",
+    "mensaje": "Como puedo configurar alertas de saldo en mi celular?",
+    "score_transaccion": 0.14,
+    "prioridad_final": "BAJO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "similitud_principal": 0.6463,
+    "margen_top1_top2": 0.0362,
+    "checklist_operativo": [
+      "Seguimiento estándar: registrar evidencia sin escalamiento urgente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** El cliente consulta cómo configurar alertas de saldo en su celular. Su prioridad actual es BAJO (con un score de transacción de 0.14).\n\n2. **Política aplicable:** Aplica la política **[fp04] POL-04: Consultas rutinarias o dudas operativas (BAJO)**. El texto indica que las preguntas sobre consultas de saldos u operativa general sin indicios de compromiso de seguridad corresponden a prioridad BAJO, se registran sin escalamiento a la mesa de fraude y deben atenderse por el flujo normal de soporte.\n\n3. **Verificaciones sugeridas:** Según la política, el analista debe verificar que no existan indicios de compromiso de seguridad y derivar el caso para ser atendido por el flujo normal de soporte, sin realizar escalamiento a la mesa de fraude. *(Nota: Las políticas proporcionadas no detallan plazos ni pasos adicionales de verificación).*",
+    "error_llm": null,
+    "politica_rag_original": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-085",
+    "mensaje": "Solicito informacion sobre los beneficios de fidelizacion",
+    "score_transaccion": 0.08,
+    "prioridad_final": "BAJO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "similitud_principal": 0.7124,
+    "margen_top1_top2": 0.0862,
+    "checklist_operativo": [
+      "Seguimiento estándar: registrar evidencia sin escalamiento urgente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** El cliente solicita información sobre los beneficios de fidelización. Su prioridad final es BAJO y el score de la transacción es 0.08.\n\n2. **Política aplicable:** Aplica la política `POL-04: Consultas rutinarias o dudas operativas (BAJO)`. Esta indica que las preguntas sobre consultas operativas o dudas sin indicios de compromiso de seguridad corresponden a prioridad BAJO, se registran sin escalamiento a la mesa de fraude y se atienden por el flujo normal de soporte.\n\n3. **Verificaciones sugeridas:** Según la política, se debe atender al cliente por el flujo normal de soporte sin realizar escalamiento a la mesa de fraude. La información sobre otros aspectos no está contemplada en las políticas proporcionadas.",
+    "error_llm": null,
+    "politica_rag_original": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-073",
+    "mensaje": "Quiero saber cuanto me falta para completar el pago minimo",
+    "score_transaccion": 0.24,
+    "prioridad_final": "BAJO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "similitud_principal": 0.6302,
+    "margen_top1_top2": 0.0129,
+    "checklist_operativo": [
+      "Seguimiento estándar: registrar evidencia sin escalamiento urgente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:**\nEl cliente pregunta cuánto le falta para completar el pago mínimo. La prioridad final de la alerta es BAJO y el score de la transacción es 0.24.\n\n2. **Política aplicable:**\nLa política aplicable es **[fp04] POL-04: Consultas rutinarias o dudas operativas (BAJO)**. El texto indica que las preguntas sobre consultar saldos u operaciones rutinarias sin indicios de compromiso de seguridad corresponden a prioridad BAJO, se registran sin escalamiento a mesa de fraude y se atienden por el flujo normal de soporte.\n\n3. **Verificaciones sugeridas:**\nSegún la política, no hay acciones de fraude que realizar; se debe atender la consulta del cliente por el flujo normal de soporte sin escalar a la mesa de fraude. (La política [fp05] no aplica a este caso).",
+    "error_llm": null,
+    "politica_rag_original": "POL-04: Consultas rutinarias o dudas operativas (BAJO)",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-001",
+    "mensaje": "Me robaron el celular y estan sacando plata de mi cuenta ya!",
+    "score_transaccion": 0.2,
+    "prioridad_final": "CRÍTICO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-01: Emergencia y fraude confirmado (CRÍTICO)",
+    "similitud_principal": 0.6739,
+    "margen_top1_top2": 0.0332,
+    "checklist_operativo": [
+      "Escalamiento prioritario: revisar bloqueo inmediato de tarjeta/sesión."
+    ],
+    "analisis_llm": "1. **Resumen del caso:**\nEl cliente reporta que le robaron el celular y están sacando dinero de su cuenta. Su prioridad final es CRÍTICO y el score de la transacción es 0.2.\n\n2. **Política aplicable:**\nAplica la política **[fp01] POL-01: Emergencia y fraude confirmado (CRÍTICO)**. Esta indica que si el cliente reporta robo, vaciamiento de cuenta, acceso no autorizado o una transacción con puntaje crítico, la prioridad es CRÍTICO, y se debe aplicar bloqueo preventivo inmediato de la tarjeta o canal afectado, notificar al cliente y escalar a respuesta urgente sin demora. (La política [fp02] no aplica ya que no menciona pérdida o extravío de tarjeta física con movimientos sospechosos).\n\n3. **Verificaciones sugeridas:**\nSegún la política aplicable, el analista debe realizar las siguientes acciones inmediatas:\n- Aplicar bloqueo preventivo inmediato de la tarjeta o canal afectado.\n- Notificar al cliente.\n- Escalar a respuesta urgente sin demora.\n*(Nota: Las políticas proporcionadas no detallan verificaciones adicionales sobre comercios, montos o estado de tarjeta física para este caso).*",
+    "error_llm": null,
+    "politica_rag_original": "POL-01: Emergencia y fraude confirmado (CRÍTICO)",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-006",
+    "mensaje": "Alguien entro a mi banca en linea y cambio cosas, auxilio",
+    "score_transaccion": 0.9,
+    "prioridad_final": "CRÍTICO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-01: Emergencia y fraude confirmado (CRÍTICO)",
+    "similitud_principal": 0.6425,
+    "margen_top1_top2": -0.0162,
+    "checklist_operativo": [
+      "Escalamiento prioritario: revisar bloqueo inmediato de tarjeta/sesión."
+    ],
+    "analisis_llm": "1. **Resumen del caso:**\nEl cliente reporta acceso no autorizado a su banca en línea y modificación de datos, solicitando auxilio. Su prioridad final es CRÍTICO y el score de la transacción es 0.9.\n\n2. **Política aplicable:**\nAplica la política **[fp01] POL-01: Emergencia y fraude confirmado (CRÍTICO)**. Esta política indica que si el cliente reporta acceso no autorizado o una transacción con puntaje crítico, la prioridad es CRÍTICO, y se debe aplicar bloqueo preventivo inmediato de la tarjeta o canal afectado, notificar al cliente y escalar a respuesta urgente sin demora.\n\n3. **Verificaciones sugeridas:**\nSegún las políticas proporcionadas, no se mencionan verificaciones adicionales específicas para este caso (la política [fp03] sobre familiares o terceros no aplica, ya que no se menciona en las políticas proporcionadas información sobre pasos de verificación específicos para POL-01, más allá de aplicar el bloqueo preventivo, notificar y escalar).",
+    "error_llm": null,
+    "politica_rag_original": "POL-03: Posible transacción realizada por familiar o tercero conocido",
+    "desempate_aplicado": true
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-021",
+    "mensaje": "Alguien esta usando mi tarjeta de credito en este instante, auxilio",
+    "score_transaccion": 0.81,
+    "prioridad_final": "CRÍTICO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-02: Pérdida o extravío de tarjeta física con movimientos sospechosos",
+    "similitud_principal": 0.6835,
+    "margen_top1_top2": 0.0036,
+    "checklist_operativo": [
+      "Escalamiento prioritario: revisar bloqueo inmediato de tarjeta/sesión.",
+      "Validar estado de tarjeta física y confirmar bloqueo preventivo."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** El cliente reporta que alguien está usando su tarjeta de crédito en este instante y pide auxilio. La prioridad final es CRÍTICO y el score de la transacción es 0.81.\n\n2. **Política aplicable:** Las políticas aplicables son la **POL-01** (Emergencia y fraude confirmado) y la **POL-02** (Pérdida o extravío de tarjeta física con movimientos sospechosos). La POL-01 indica que ante acceso no autorizado o transacción con puntaje crítico, la prioridad es CRÍTICO y se debe aplicar bloqueo preventivo inmediato, notificar al cliente y escalar a respuesta urgente sin demora. La POL-02 indica que cuando el cliente observa movimientos inusuales tras perder su tarjeta, el caso pasa a REVISAR o CRÍTICO si supera el umbral, y el analista debe verificar el estado de la tarjeta, revisar comercios y montos, confirmar bloqueo y orientar sobre reposición o disputa.\n\n3. **Verificaciones sugeridas:** Según las políticas, el analista debe:\n   - Aplicar bloqueo preventivo inmediato de la tarjeta o canal afectado sin demora.\n   - Verificar el estado actual de la tarjeta.\n   - Revisar comercios y montos recientes.\n   - Confirmar el bloqueo preventivo si aún no está activa la restricción.\n   - Notificar al cliente y escalar a respuesta urgente.\n   - Orientar sobre la reposición o disputa.",
+    "error_llm": null,
+    "politica_rag_original": "POL-02: Pérdida o extravío de tarjeta física con movimientos sospechosos",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-027",
+    "mensaje": "Hicieron una compra internacional enorme sin mi permiso, ayuda",
+    "score_transaccion": 0.86,
+    "prioridad_final": "CRÍTICO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-01: Emergencia y fraude confirmado (CRÍTICO)",
+    "similitud_principal": 0.6437,
+    "margen_top1_top2": -0.0072,
+    "checklist_operativo": [
+      "Escalamiento prioritario: revisar bloqueo inmediato de tarjeta/sesión."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** El cliente reporta que se realizó una compra internacional enorme sin su permiso. La prioridad actual es CRÍTICO y el score de la transacción es 0.86.\n\n2. **Política aplicable:** Aplica la política `[fp01] POL-01: Emergencia y fraude confirmado (CRÍTICO)`. Esta indica que ante un acceso no autorizado o una transacción con puntaje crítico, la prioridad es CRÍTICO, requiriendo un bloqueo preventivo inmediato de la tarjeta o canal afectado, notificar al cliente y escalar a respuesta urgente sin demora. La información proporcionada no menciona otras políticas aplicables.\n\n3. **Verificaciones sugeridas:** Según la política aplicada, el analista debe realizar de inmediato el bloqueo preventivo de la tarjeta o canal afectado, notificar al cliente y escalar el caso a respuesta urgente. La información proporcionada no especifica verificaciones adicionales.",
+    "error_llm": null,
+    "politica_rag_original": "POL-03: Posible transacción realizada por familiar o tercero conocido",
+    "desempate_aplicado": true
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-014",
+    "mensaje": "No estoy en Bogota y me llego alerta de compra presencial aqui",
+    "score_transaccion": 0.68,
+    "prioridad_final": "CRÍTICO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-02: Pérdida o extravío de tarjeta física con movimientos sospechosos",
+    "similitud_principal": 0.6461,
+    "margen_top1_top2": -0.0053,
+    "checklist_operativo": [
+      "Escalamiento prioritario: revisar bloqueo inmediato de tarjeta/sesión."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** El cliente reporta que no se encuentra en Bogotá y le llegó una alerta de compra presencial en dicha ubicación. La prioridad final es CRÍTICO y el score de la transacción es 0.68.\n\n2. **Política aplicable:** Aplica la política **[fp02] POL-02: Pérdida o extravío de tarjeta física con movimientos sospechosos**. El texto indica que cuando el cliente indica que perdió su billetera o tarjeta y observa movimientos inusuales, el caso pasa a REVISAR (o CRÍTICO si el puntaje transaccional supera el umbral crítico).\n\n3. **Verificaciones sugeridas:** Según la política, el analista debe:\n   - Verificar el estado actual de la tarjeta.\n   - Revisar comercios y montos recientes.\n   - Confirmar bloqueo preventivo si aún no está activa la restricción.\n   - Orientar sobre reposición o disputa.",
+    "error_llm": null,
+    "politica_rag_original": "POL-03: Posible transacción realizada por familiar o tercero conocido",
+    "desempate_aplicado": true
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-008",
+    "mensaje": "Hicieron una compra en linea que yo jamas autorice, urgente",
+    "score_transaccion": 0.12,
+    "prioridad_final": "CRÍTICO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-01: Emergencia y fraude confirmado (CRÍTICO)",
+    "similitud_principal": 0.6571,
+    "margen_top1_top2": 0.0003,
+    "checklist_operativo": [
+      "Escalamiento prioritario: revisar bloqueo inmediato de tarjeta/sesión."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** El cliente reporta una compra en línea no autorizada de forma urgente. Su prioridad final es CRÍTICO y el score de la transacción es 0.12.\n\n2. **Política aplicable:** Aplica la política `[fp01] POL-01: Emergencia y fraude confirmado (CRÍTICO)`. Esta política indica que si el cliente reporta acceso no autorizado, la prioridad es CRÍTICO, y se debe aplicar bloqueo preventivo inmediato de la tarjeta o canal afectado, notificar al cliente y escalar a respuesta urgente sin demora.\n\n3. **Verificaciones sugeridas:** La política proporcionada no menciona verificaciones específicas para este caso (las verificaciones de uso compartido corresponden a la política `[fp03]`, la cual no aplica para fraude confirmado por acceso no autorizado).",
+    "error_llm": null,
+    "politica_rag_original": "POL-01: Emergencia y fraude confirmado (CRÍTICO)",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-022",
+    "mensaje": "No reconosco esta salida de dinero tan grande, bloqueen urgente",
+    "score_transaccion": 0.77,
+    "prioridad_final": "CRÍTICO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-01: Emergencia y fraude confirmado (CRÍTICO)",
+    "similitud_principal": 0.6874,
+    "margen_top1_top2": 0.0293,
+    "checklist_operativo": [
+      "Escalamiento prioritario: revisar bloqueo inmediato de tarjeta/sesión."
+    ],
+    "analisis_llm": "1. **Resumen del caso:**\nEl cliente reporta que no reconoce una salida de dinero grande y exige un bloqueo urgente. La prioridad final es CRÍTICO y el score de la transacción es 0.77.\n\n2. **Política aplicable:**\nAplica la política **[fp01] POL-01: Emergencia y fraude confirmado (CRÍTICO)**. El texto indica que si el cliente reporta acceso no autorizado o una transacción con puntaje crítico, la prioridad es CRÍTICO, y se debe aplicar bloqueo preventivo inmediato de la tarjeta o canal afectado, notificar al cliente y escalar a respuesta urgente sin demora. La política **[fp03]** no es aplicable ya que el cliente no menciona a un familiar o tercero conocido.\n\n3. **Verificaciones sugeridas:**\nSegún la política aplicable, el analista debe:\n- Aplicar bloqueo preventivo inmediato de la tarjeta o canal afectado.\n- Notificar al cliente.\n- Escalar a respuesta urgente sin demora.\n*(Nota: Las verificaciones sobre uso compartido de dispositivos o familiares de la política [fp03] no aplican a este caso).*",
+    "error_llm": null,
+    "politica_rag_original": "POL-01: Emergencia y fraude confirmado (CRÍTICO)",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-011",
+    "mensaje": "Bloqueen todo ya, me hackearon el correo y la app del banco",
+    "score_transaccion": 0.35,
+    "prioridad_final": "CRÍTICO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-01: Emergencia y fraude confirmado (CRÍTICO)",
+    "similitud_principal": 0.697,
+    "margen_top1_top2": 0.0691,
+    "checklist_operativo": [
+      "Escalamiento prioritario: revisar bloqueo inmediato de tarjeta/sesión."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** El cliente reporta que le hackearon el correo y la app del banco, exigiendo que bloqueen todo. Su prioridad final es CRÍTICO y el score de la transacción es 0.35.\n\n2. **Política aplicable:** Aplica la política **[fp01] POL-01: Emergencia y fraude confirmado (CRÍTICO)**. Su texto indica que si el cliente reporta acceso no autorizado o el caso es de prioridad crítica, se debe aplicar bloqueo preventivo inmediato de la tarjeta o canal afectado, notificar al cliente y escalar a respuesta urgente sin demora. La información proporcionada no menciona otras políticas aplicables.\n\n3. **Verificaciones sugeridas:** Según la política aplicable, el analista debe aplicar el bloqueo preventivo inmediato del canal o tarjeta afectada, notificar al cliente y escalar a respuesta urgente sin demora. Cualquier otra verificación adicional no está especificada en las políticas proporcionadas.",
+    "error_llm": null,
+    "politica_rag_original": "POL-01: Emergencia y fraude confirmado (CRÍTICO)",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-013",
+    "mensaje": "Socorro me estan transfiriendo toda la plata de mi cuenta ahorita mismo",
+    "score_transaccion": 0.18,
+    "prioridad_final": "CRÍTICO",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-01: Emergencia y fraude confirmado (CRÍTICO)",
+    "similitud_principal": 0.6709,
+    "margen_top1_top2": 0.0129,
+    "checklist_operativo": [
+      "Escalamiento prioritario: revisar bloqueo inmediato de tarjeta/sesión."
+    ],
+    "analisis_llm": "1. **Resumen del caso:**\nEl cliente reporta que le están transfiriendo todo su dinero en este momento. La prioridad final es CRÍTICO.\n\n2. **Política aplicable:**\nAplica la política [fp01] POL-01: Emergencia y fraude confirmado (CRÍTICO). El texto indica que si el cliente reporta robo, vaciamiento de cuenta, acceso no autorizado o una transacción con puntaje crítico, la prioridad es CRÍTICO, y se debe aplicar bloqueo preventivo inmediato de la tarjeta o canal afectado, notificar al cliente y escalar a respuesta urgente sin demora.\n\n3. **Verificaciones sugeridas:**\nSegún las políticas proporcionadas, no se mencionan verificaciones adicionales específicas para este escenario de emergencia, ya que la política exige la ejecución inmediata del bloqueo preventivo, la notificación al cliente y el escalamiento a respuesta urgente. *(Nota: La política [fp03] sobre familiares o terceros no aplica, ya que esta regla es exclusiva para cuando el cliente duda sobre operaciones de allegados).*",
+    "error_llm": null,
+    "politica_rag_original": "POL-01: Emergencia y fraude confirmado (CRÍTICO)",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-035",
+    "mensaje": "Me descontaron mas de lo que esperaba en esa compra",
+    "score_transaccion": 0.52,
+    "prioridad_final": "REVISAR",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-05: Disputas de comercio, pagos digitales y ajustes",
+    "similitud_principal": 0.6464,
+    "margen_top1_top2": 0.0478,
+    "checklist_operativo": [
+      "Revisión manual: validar movimientos recientes y contexto del cliente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** El cliente reporta que le descontaron más de lo esperado en una compra (manejo del cliente). La alerta tiene prioridad REVISAR y un score de transacción de 0.52.\n\n2. **Política aplicable:** Aplica la política `[fp05] POL-05: Disputas de comercio, pagos digitales y ajustes`, la cual indica que se debe verificar el estado en la pasarela o comercio, contrastar con el extracto o movimientos pendientes, y escalar a disputa solo si persiste la inconsistencia. *(Nota: La información proporcionada no contiene reglas ni plazos adicionales).*\n\n3. **Verificaciones sugeridas:** Según la política aplicable, el analista debe:\n   - Verificar el estado de la transacción en la pasarela o comercio.\n   - Contrastar la operación con el extracto o los movimientos pendientes.\n   - Escalar a disputa únicamente si la inconsistencia persiste.",
+    "error_llm": null,
+    "politica_rag_original": "POL-05: Disputas de comercio, pagos digitales y ajustes",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-056",
+    "mensaje": "Pague con PSE y se cerro la pagina, quiero verificar si paso",
+    "score_transaccion": 0.41,
+    "prioridad_final": "REVISAR",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-05: Disputas de comercio, pagos digitales y ajustes",
+    "similitud_principal": 0.6574,
+    "margen_top1_top2": 0.0564,
+    "checklist_operativo": [
+      "Revisión manual: validar movimientos recientes y contexto del cliente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:**\nEl cliente reporta que pagó con PSE, la página se cerró y quiere verificar si la transacción pasó. La prioridad final es REVISAR y el score de la transacción es 0.41.\n\n2. **Política aplicable:**\nLa política que encaja es **[fp05] POL-05: Disputas de comercio, pagos digitales y ajustes**. El texto indica que se debe verificar el estado en la pasarela/comercio, contrastar con extracto o movimientos pendientes y escalar a disputa solo si persiste la inconsistencia. \n*(Nota: La política [fp03] sobre familiares o terceros conocidos no se ajusta al motivo reportado por el cliente).*\n\n3. **Verificaciones sugeridas:**\nSegún la política aplicable, el analista debe:\n* Verificar el estado de la transacción en la pasarela o en el comercio.\n* Contrastar la información con el extracto o los movimientos pendientes.\n* Escalar a disputa únicamente si persiste la inconsistencia.",
+    "error_llm": null,
+    "politica_rag_original": "POL-05: Disputas de comercio, pagos digitales y ajustes",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-041",
+    "mensaje": "Queriarevisar el estao de mi última compra",
+    "score_transaccion": 0.55,
+    "prioridad_final": "REVISAR",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-05: Disputas de comercio, pagos digitales y ajustes",
+    "similitud_principal": 0.6614,
+    "margen_top1_top2": 0.0444,
+    "checklist_operativo": [
+      "Revisión manual: validar movimientos recientes y contexto del cliente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:**\nEl cliente reporta que quería revisar el estado de su última compra. La alerta tiene prioridad final REVISAR y un score de transacción de 0.55.\n\n2. **Política aplicable:**\nAplica la política POL-05 (Disputas de comercio, pagos digitales y ajustes), la cual indica verificar el estado en la pasarela o comercio, contrastar con extracto o movimientos pendientes, y escalar a disputa solo si persiste la inconsistencia. *(Nota: La política POL-03 sobre terceros conocidos también menciona que los casos con duda de familiares suelen caer en REVISAR, pero la acción directa del cliente corresponde a POL-05).*\n\n3. **Verificaciones sugeridas:**\nSegún las políticas proporcionadas, el analista debe:\n- Verificar el estado en la pasarela o comercio.\n- Contrastar con el extracto o movimientos pendientes.\n- Escalar a disputa solo si persiste la inconsistencia.\n- (Adicionalmente, si aplica el escenario de POL-03) Verificar si hubo uso compartido de dispositivo, clave o sesión, y confirmar con el titular si reconoce la operación antes de abrir un contracargo por fraude externo.",
+    "error_llm": null,
+    "politica_rag_original": "POL-05: Disputas de comercio, pagos digitales y ajustes",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-031",
+    "mensaje": "Perdi la billetera con mis tarjetas y veo movimientos raros",
+    "score_transaccion": 0.65,
+    "prioridad_final": "REVISAR",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-02: Pérdida o extravío de tarjeta física con movimientos sospechosos",
+    "similitud_principal": 0.7646,
+    "margen_top1_top2": 0.0844,
+    "checklist_operativo": [
+      "Revisión manual: validar movimientos recientes y contexto del cliente.",
+      "Validar estado de tarjeta física y confirmar bloqueo preventivo."
+    ],
+    "analisis_llm": "1. **Resumen del caso:**\nEl cliente reporta la pérdida de su billetera con sus tarjetas y observa movimientos extraños. La prioridad actual del caso es REVISAR y el score de la transacción es 0.65.\n\n2. **Política aplicable:**\nAplica la política **POL-02 (Pérdida o extravío de tarjeta física con movimientos sospechosos)**. Esta política indica que cuando el cliente indica que perdió su billetera o tarjeta y observa movimientos inusuales, el caso pasa a REVISAR (o CRÍTICO si el puntaje transaccional supera el umbral crítico).\n\n3. **Verificaciones sugeridas:**\nSegún la política, el analista debe:\n- Verificar el estado actual de la tarjeta.\n- Revisar comercios y montos recientes.\n- Confirmar el bloqueo preventivo si aún no está activa la restricción.\n- Orientar sobre la reposición o disputa.",
+    "error_llm": null,
+    "politica_rag_original": "POL-02: Pérdida o extravío de tarjeta física con movimientos sospechosos",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-039",
+    "mensaje": "Hay un nombre raro en el extracto que no identifico de una",
+    "score_transaccion": 0.66,
+    "prioridad_final": "REVISAR",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-03: Posible transacción realizada por familiar o tercero conocido",
+    "similitud_principal": 0.5988,
+    "margen_top1_top2": 0.0048,
+    "checklist_operativo": [
+      "Revisión manual: validar movimientos recientes y contexto del cliente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** El cliente reporta un nombre extraño en el extracto que no identifica, con un score de transacción de 0.66 y una prioridad final de REVISAR.\n\n2. **Política aplicable:** Aplica la política **POL-03 (Posible transacción realizada por familiar o tercero conocido)**, la cual indica que si el cliente duda si una transferencia o compra la realizó un familiar cercano o persona con acceso previo, el caso suele caer en REVISAR. Además, señala que antes de abrir un contracargo por fraude externo, se debe verificar si hubo uso compartido de dispositivo, clave o sesión, y confirmar con el titular si reconoce la operación. (Nota: la política POL-05 proporcionada no contiene información sobre nombres extraños en extractos, por lo que no se aplica a este punto específico).\n\n3. **Verificaciones sugeridas:** Según la política, el analista debe:\n   - Verificar si hubo uso compartido de dispositivo, clave o sesión.\n   - Confirmar con el titular si reconoce la operación antes de abrir un contracargo por fraude externo.",
+    "error_llm": null,
+    "politica_rag_original": "POL-03: Posible transacción realizada por familiar o tercero conocido",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-051",
+    "mensaje": "Tengo un movimiento con un nombre en ingles que no ubico",
+    "score_transaccion": 0.49,
+    "prioridad_final": "REVISAR",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-03: Posible transacción realizada por familiar o tercero conocido",
+    "similitud_principal": 0.5778,
+    "margen_top1_top2": 0.0007,
+    "checklist_operativo": [
+      "Revisión manual: validar movimientos recientes y contexto del cliente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:**\nEl cliente reporta un movimiento con un nombre en inglés que no ubica. La prioridad final es REVISAR y el score de la transacción es 0.49.\n\n2. **Política aplicable:**\nLa política que encaja es **[fp03] POL-03: Posible transacción realizada por familiar o tercero conocido**. Esta indica que si el cliente duda si una transferencia o compra la realizó un familiar cercano o persona con acceso previo, el caso suele caer en REVISAR, y que antes de abrir un contracargo por fraude externo se debe verificar si hubo uso compartido de dispositivo, clave o sesión, y confirmar con el titular si reconoce la operación. *(Nota: La información proporcionada no menciona políticas específicas sobre nombres en inglés).*\n\n3. **Verificaciones sugeridas:**\nSegún la política aplicable, el analista debe:\n- Verificar si hubo uso compartido de dispositivo, clave o sesión.\n- Confirmar con el titular si reconoce la operación.",
+    "error_llm": null,
+    "politica_rag_original": "POL-03: Posible transacción realizada por familiar o tercero conocido",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-060",
+    "mensaje": "Me hicieron un cargo pero no me llego comprobante de la tienda",
+    "score_transaccion": 0.27,
+    "prioridad_final": "REVISAR",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-05: Disputas de comercio, pagos digitales y ajustes",
+    "similitud_principal": 0.6978,
+    "margen_top1_top2": 0.0418,
+    "checklist_operativo": [
+      "Revisión manual: validar movimientos recientes y contexto del cliente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:**\nEl cliente reporta que le realizaron un cargo pero no le llegó el comprobante de la tienda. La alerta tiene prioridad REVISAR y un score de transacción de 0.27.\n\n2. **Política aplicable:**\n[fp05] POL-05: Disputas de comercio, pagos digitales y ajustes.\nEl texto indica: verificar estado en pasarela/comercio, contrastar con extracto/movimientos pendientes y escalar a disputa solo si persiste inconsistencia. \n*(Nota: La política [fp03] sobre familiares o terceros conocidos no aplica según el reporte del cliente).*\n\n3. **Verificaciones sugeridas:**\nSegún la política aplicable, el analista debe:\n- Verificar el estado en la pasarela o comercio.\n- Contrastar con el extracto o movimientos pendientes.\n- Escalar a disputa solo si persiste la inconsistencia.",
+    "error_llm": null,
+    "politica_rag_original": "POL-05: Disputas de comercio, pagos digitales y ajustes",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-057",
+    "mensaje": "Veo un ajuste en el saldo y no entiendo de que se trata",
+    "score_transaccion": 0.46,
+    "prioridad_final": "REVISAR",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-05: Disputas de comercio, pagos digitales y ajustes",
+    "similitud_principal": 0.6728,
+    "margen_top1_top2": 0.0717,
+    "checklist_operativo": [
+      "Revisión manual: validar movimientos recientes y contexto del cliente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** El cliente reporta que ve un ajuste en su saldo y no entiende de qué se trata. La prioridad final es REVISAR y el score de la transacción es 0.46.\n\n2. **Política aplicable:** La política aplicable es `[fp05] POL-05: Disputas de comercio, pagos digitales y ajustes`, la cual indica que se debe verificar el estado en la pasarela/comercio, contrastar con el extracto o movimientos pendientes, y escalar a disputa solo si persiste la inconsistencia.\n\n3. **Verificaciones sugeridas:** Según la política, el analista debe:\n   - Verificar el estado en la pasarela o comercio.\n   - Contrastar con el extracto o movimientos pendientes.\n   - Escalar a disputa únicamente si la inconsistencia persiste.",
+    "error_llm": null,
+    "politica_rag_original": "POL-05: Disputas de comercio, pagos digitales y ajustes",
+    "desempate_aplicado": false
+  },
+  {
+    "lote": "TEST",
+    "id_alerta": "ALT-046",
+    "mensaje": "Me figura una transaccion pendiente de ayer que no reconozco del todo",
+    "score_transaccion": 0.57,
+    "prioridad_final": "REVISAR",
+    "top_k": 2,
+    "umbral_accion_politica": 0.65,
+    "politica_principal": "POL-05: Disputas de comercio, pagos digitales y ajustes",
+    "similitud_principal": 0.6966,
+    "margen_top1_top2": 0.0032,
+    "checklist_operativo": [
+      "Revisión manual: validar movimientos recientes y contexto del cliente."
+    ],
+    "analisis_llm": "1. **Resumen del caso:** El cliente reporta una transacción pendiente del día anterior que no reconoce del todo. La prioridad final es REVISAR y el score de la transacción es 0.57.\n\n2. **Política aplicable:** Aplica la política [fp03] (POL-03: Posible transacción realizada por familiar o tercero conocido), la cual indica que si el cliente duda si una transferencia o compra la realizó un familiar cercano o persona con acceso previo, el caso cae en REVISAR. Además, señala que antes de abrir un contracargo por fraude externo, se debe verificar el uso compartido de dispositivo, clave o sesión, y confirmar con el titular si reconoce la operación. (También se complementa con la política [fp05] sobre disputas de comercio, pagos digitales y ajustes).\n\n3. **Verificaciones sugeridas:** Según las políticas proporcionadas, el analista debe:\n- Verificar el estado en la pasarela/comercio y contrastarlo con el extracto o movimientos pendientes.\n- Verificar si hubo uso compartido de dispositivo, clave o sesión.\n- Confirmar con el titular si reconoce la operación antes de abrir un contracargo por fraude externo.\n- Escalar a disputa solo si persiste la inconsistencia.",
+    "error_llm": null,
+    "politica_rag_original": "POL-05: Disputas de comercio, pagos digitales y ajustes",
+    "desempate_aplicado": false
+  }
+]
